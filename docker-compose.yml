@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  sharif-hospital-opd:
+    build: .
+    container_name: sharif-hospital-opd
+    ports:
+      - "8080:80"
+    restart: unless-stopped
